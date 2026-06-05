@@ -1,0 +1,26 @@
+{
+  "name": "ClearQuit — Quit Vaping, One Craving at a Time",
+  "short_name": "ClearQuit",
+  "description": "The first quit-vaping app designed for the moment a craving actually hits. 90-second SOS, trigger detection, recovery score, no streak shame.",
+  "start_url": "https://clearquit.app/",
+  "scope": "https://clearquit.app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EE",
+  "theme_color": "#FAF6EE",
+  "categories": ["health", "lifestyle", "medical"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%23FAF6EE'/%3E%3Cpath fill='%23141414' d='M96 24L107 84L168 96L107 108L96 168L85 108L24 96L85 84L96 24Z'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23FAF6EE'/%3E%3Cpath fill='%23141414' d='M256 64L286 224L448 256L286 288L256 448L226 288L64 256L226 224L256 64Z'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
